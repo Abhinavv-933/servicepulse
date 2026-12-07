@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: #f6f8fb;
+  --color-ink: #14223a;
+  --color-muted: #54657b;
+  --color-line: #dce4ee;
+  --color-accent: #2455c5;
+  --color-accent-soft: #eef4ff;
+  --color-worsening: #a22635;
+  --color-improving: #156242;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  button, select, summary {
+    cursor: pointer;
+  }
+}
+
+@utility surface {
+  @apply rounded-xl border border-line bg-white shadow-[0_1px_2px_#16284606];
+}
